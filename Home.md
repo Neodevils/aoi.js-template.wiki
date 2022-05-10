@@ -1,1 +1,1 @@
-Welcome to the texas wiki!
+You can start with going to code!
